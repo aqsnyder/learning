@@ -31,10 +31,10 @@ type = "book"
 label = "Textbook"
 access = "paid"
 level = "intermediate"
-url = "https://nhbs.com/an-introduction-to-population-genetics-book"
+url = "https://www.nhbs.com/an-introduction-to-population-genetics-book"
 link_text = "Book"
 description = "A compact, modern, 287-page treatment built around inference from real sequence data: drift and mutation, coalescence, population structure, demographic inference, linkage disequilibrium and mapping, selection in finite populations, the neutral theory and tests of it. The best paired reading with Coop's notes (ISBN 9781605351537)"
-verified = 2026-10-13
+verified = 2026-12-03
 
 [[groups.items]]
 id = "evolutionary-rate-at-the-molecular-level"

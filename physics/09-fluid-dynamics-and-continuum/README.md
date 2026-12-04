@@ -34,7 +34,7 @@ After this section you can:
 | | 📕 Book | Elementary Fluid Dynamics | D.J. Acheson | — | — | — |
 | | 📕 Book | Fluid Mechanics | Landau & Lifshitz | — | — | — |
 | 🔑 | 📕 Book | Data-Driven Science and Engineering | Brunton & Kutz | — | [databookuw.com](https://databookuw.com/) | — |
-| | 🎥 Video | National Committee for Fluid Mechanics Films | Ascher Shapiro et al. | 1961–1969 | [MIT](http://web.mit.edu/hml/ncfmf.html) | — |
+| | 🎥 Video | National Committee for Fluid Mechanics Films | Ascher Shapiro et al. | 1961–1969 | [MIT](https://hml.mit.edu/ncfmf/) | — |
 | | 🎓 Course | CFD Python: 12 Steps to Navier–Stokes — Lorena A. Barba & Gilbert F. Forsyth (2013; JOSE 2018) | — | — | [GitHub](https://github.com/barbagroup/CFDPython) | — |
 | | 📕 Book | A Heat Transfer Textbook (6th ed., 2024) | John H. Lienhard V & John H. Lienhard IV | 2024 | [ahtt.mit.edu (free PDF)](https://ahtt.mit.edu/) | — |
 

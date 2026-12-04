@@ -15,7 +15,7 @@ level = "beginner"
 marks = ["core"]
 url = "https://artofelectronics.net/"
 link_text = "artofelectronics.net"
-description = "The industry bible for circuit design. Its advanced companion, *The Art of Electronics: The x-Chapters*, gets an expanded 2nd edition in 2026 that adds a 100+ page chapter on sensors ([x.artofelectronics.net](https://x.artofelectronics.net/))"
+description = "The industry bible for circuit design. Its advanced companion, *The Art of Electronics: The x-Chapters*, has an expanded 2nd edition (Cambridge, 2026) that adds a 100+ page chapter on sensors ([x.artofelectronics.net](https://x.artofelectronics.net/))"
 verified = 2026-10-13
 
 [[groups.items]]

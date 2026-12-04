@@ -13,7 +13,7 @@ Do not read cover-to-cover. Use as companions to the section READMEs. Start with
 | 6 | | The Effect: An Introduction to Research Design and Causality (2nd ed.) | Nick Huntington-Klein | 2025 | Free | Beginner | [Link](https://theeffectbook.net/) | [13](../13-empirical-economics-and-causal-inference/README.md) |
 | 7 | 🔑 | Thinking, Fast and Slow | Daniel Kahneman | 2011 | Paid | Beginner | — | [03](../03-decision-theory/README.md) |
 | 8 | 🔑 | Misbehaving: The Making of Behavioral Economics | Richard Thaler | 2015 | Paid | Beginner | — | [06](../06-behavioral-economics/README.md) |
-| 9 | 🔑 | Nudge: Improving Decisions About Health, Wealth, and Happiness | Richard Thaler & Cass Sunstein | 2008 (Final Edition 2021) | Paid | Beginner | [Link](https://www.penguinrandomhouse.com/books/304634/nudge-by-richard-h-thaler-and-cass-r-sunstein/) | [06](../06-behavioral-economics/README.md) |
+| 9 | 🔑 | Nudge: Improving Decisions About Health, Wealth, and Happiness | Richard Thaler & Cass Sunstein | 2008 (Final Edition 2021) | Paid | Beginner | [Link](https://penguinrandomhouse.com/books/690485/nudge-by-richard-h-thaler-and-cass-r-sunstein/9780525508526) | [06](../06-behavioral-economics/README.md) |
 | 10 | | The Bitcoin Standard | Saifedean Ammous | 2018 | Paid | Beginner | [Link](https://saifedean.com/thebitcoinstandard/) | [10](../10-monetary-economics-and-crypto/README.md) |
 | 11 | | The Alignment Problem | Brian Christian | 2020 | Paid | Beginner | — | [11](../11-ai-alignment-economics-and-frontiers/README.md) |
 | 12 | | Causal Inference: The Mixtape | Scott Cunningham | 2021 | Free | Intermediate | [Link](https://mixtape.scunning.com/) | [13](../13-empirical-economics-and-causal-inference/README.md) |

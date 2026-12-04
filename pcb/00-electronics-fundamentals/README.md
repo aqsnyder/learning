@@ -24,7 +24,7 @@ After this section you can:
 
 | Priority | Type | Resource | Author(s) | Year | Link | Description |
 |---|---|---|---|---|---|---|
-| 🔑 | 📕 Book | *The Art of Electronics* (3rd ed.) | Horowitz & Hill | 2015 | [artofelectronics.net](https://artofelectronics.net/) | The industry bible for circuit design. Its advanced companion, *The Art of Electronics: The x-Chapters*, gets an expanded 2nd edition in 2026 that adds a 100+ page chapter on sensors ([x.artofelectronics.net](https://x.artofelectronics.net/)) |
+| 🔑 | 📕 Book | *The Art of Electronics* (3rd ed.) | Horowitz & Hill | 2015 | [artofelectronics.net](https://artofelectronics.net/) | The industry bible for circuit design. Its advanced companion, *The Art of Electronics: The x-Chapters*, has an expanded 2nd edition (Cambridge, 2026) that adds a 100+ page chapter on sensors ([x.artofelectronics.net](https://x.artofelectronics.net/)) |
 | 🔑 | 📕 Book (Lab Companion) | *Learning the Art of Electronics* | Hayes & Horowitz | — | [artofelectronics.net](https://artofelectronics.net/) | Practical lab companion: a paid Cambridge University Press book, not a free one. A 2nd edition is now available |
 | | 📺 YouTube Channel | EEVblog | Dave Jones | — | [youtube.com/@EEVblog](https://www.youtube.com/@EEVblog) | Electronics tutorials, teardowns, fundamentals |
 | | 📺 YouTube Channel | GreatScott! | — | — | [youtube.com/@greatscottlab](https://www.youtube.com/@greatscottlab) | Beginner-friendly electronics projects |

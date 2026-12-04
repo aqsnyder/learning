@@ -160,7 +160,7 @@ pass are ticked. Everything else is there for going deeper.
 - [ ] 🔑 Understanding Quantum Information & Computation — John Watrous (IBM Quantum Learning; successor to the archived Qiskit Textbook) <!-- id:physics/07/understanding-quantum-information -->
 - [ ] 🔑 Quantum Computation and Quantum Information — Nielsen & Chuang <!-- id:physics/07/quantum-computation-and-quantum -->
 - [ ] IBM Quantum Learning <!-- id:physics/07/ibm-quantum-learning -->
-- [ ] Quantum Computing — John Preskill (Caltech Ph219 lecture notes) <!-- id:physics/07/quantum-computing-john-preskill-caltech -->
+- [ ] Quantum Computing — John Preskill (Caltech Ph219 lecture notes) — John Preskill <!-- id:physics/07/quantum-computing-john-preskill-caltech -->
 - [ ] Quantum Computing Since Democritus — Scott Aaronson <!-- id:physics/07/quantum-computing-since-democritus -->
 - [ ] Some light quantum mechanics — 3Blue1Brown <!-- id:physics/07/some-light-quantum-mechanics-3blue1brown -->
 - [ ] Quantum Computer Science: An Introduction — N. David Mermin <!-- id:physics/07/quantum-computer-science-an-introduction -->
@@ -169,6 +169,7 @@ pass are ticked. Everything else is there for going deeper.
 - [ ] A Quantum Engineer's Guide to Superconducting Qubits — Krantz, Kjaergaard, Yan, Orlando, Gustavsson & Oliver <!-- id:physics/07/a-quantum-engineer-s-guide-to -->
 - [ ] Quantum Error Correction Below the Surface Code Threshold — Google Quantum AI and Collaborators (Nature, 2024/2025) <!-- id:physics/07/quantum-error-correction-below-the -->
 - [ ] How to Factor 2048 Bit RSA Integers with Less Than a Million Noisy Qubits — Craig Gidney <!-- id:physics/07/how-to-factor-2048-bit-rsa-integers-with -->
+- [ ] Quantum error correction well below the color code threshold — Lavasani, Reed, Dreiling et al. <!-- id:physics/07/qec-below-color-code-threshold -->
 - [ ] 🛠️ Exercise 1: A statevector simulator from scratch <!-- id:physics/07/ex-1 -->
 - [ ] 🛠️ Exercise 2: Interference does the work: BV and Grover <!-- id:physics/07/ex-2 -->
 - [ ] 🛠️ Exercise 3: The CHSH game <!-- id:physics/07/ex-3 -->

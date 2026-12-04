@@ -49,10 +49,10 @@ type = "book"
 access = "paid"
 level = "advanced"
 marks = ["canon"]
-url = "https://wiley-vch.e-bookshelf.de/fast-circuit-boards-10620117.html"
+url = "https://www.wiley-vch.de/en/areas-interest/engineering/electrical-electronics-engineering-10ee/circuit-theory-design-10ee1/fast-circuit-boards-978-1-119-41390-5"
 link_text = "Wiley"
 description = "How energy travels as fields, not currents. Reframes how you think about power delivery at the physics level."
-verified = 2026-10-13
+verified = 2026-12-03
 
 [[groups.items]]
 id = "principles-of-power-integrity-for-pdn"

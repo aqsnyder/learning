@@ -304,6 +304,7 @@ pass are ticked. Everything else is there for going deeper.
 - [ ] Build a project entirely with AI assistance <!-- id:software/09/build-a-project-entirely-with-ai -->
 - [ ] 🔑 Building effective agents — Erik Schluntz, Barry Zhang (Anthropic) <!-- id:software/09/building-effective-agents -->
 - [ ] 🔑 Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity, plus the Feb 2026 update — Joel Becker, Nate Rush, Elizabeth Barnes, David Rein (METR); update: Becker, Rush, Tom Cunningham, Rein, Khalid Mahamud <!-- id:software/09/measuring-the-impact-of-early-2025-ai-on -->
+- [ ] How AI Impacts Skill Formation — Judy Hanwen Shen, Alex Tamkin <!-- id:software/09/how-ai-impacts-skill-formation -->
 - [ ] State of AI-assisted Software Development 2025 (DORA) — Google Cloud DORA <!-- id:software/09/state-of-ai-assisted-software -->
 - [ ] Effective context engineering for AI agents — Prithvi Rajasekaran, Ethan Dixon, Carly Ryan, Jeremy Hadfield (Anthropic Applied AI team) <!-- id:software/09/effective-context-engineering-for-ai -->
 - [ ] Claude Code best practices — Anthropic <!-- id:software/09/claude-code-best-practices -->
