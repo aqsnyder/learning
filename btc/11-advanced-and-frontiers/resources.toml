@@ -225,7 +225,7 @@ title = "Silent Payments (BIP 352)"
 type = "concept"
 url = "https://github.com/bitcoin/bips/blob/master/bip-0352.mediawiki"
 link_text = "BIP 352"
-description = "Reusable stealth addresses that need no notification transaction. BIP Complete; wallet support is growing (e.g. Sparrow 2.5 receiving, 2026), libsecp256k1 0.8 ships a silent-payments module, and Bitcoin Core support is being merged (2026)"
+description = "Reusable stealth addresses that need no notification transaction. BIP Complete; wallet support is growing (e.g. Sparrow 2.5 receiving, 2026), libsecp256k1 0.8 ships a silent-payments module, and Bitcoin Core support is in progress but not in a release (none as of 32.1, checked 2026-12-03)"
 verified = 2026-10-13
 
 [[groups.items]]

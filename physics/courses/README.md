@@ -31,7 +31,7 @@ Great lectures can make difficult concepts click in ways that textbooks alone ca
 | 18 | | IBM Quantum Learning | — | — | — | — | [quantum.cloud.ibm.com/learning](https://quantum.cloud.ibm.com/learning/en) | [07](../07-quantum-computing/README.md) |
 | 19 | | MIT 8.231 Physics of Solids I (Fall 2006) — Xiao-Gang Wen (problem sets only) | — | — | — | — | [MIT OCW](https://ocw.mit.edu/courses/8-231-physics-of-solids-i-fall-2006/) | [08](../08-condensed-matter-and-materials/README.md) |
 | 20 | | The Oxford Solid State Basics (lecture videos, 2014) | Steven H. Simon | 2014 | — | — | [Oxford Podcasts](https://podcasts.ox.ac.uk/series/oxford-solid-state-basics) | [08](../08-condensed-matter-and-materials/README.md) |
-| 21 | | National Committee for Fluid Mechanics Films | Ascher Shapiro et al. | 1961–1969 | — | — | [MIT](http://web.mit.edu/hml/ncfmf.html) | [09](../09-fluid-dynamics-and-continuum/README.md) |
+| 21 | | National Committee for Fluid Mechanics Films | Ascher Shapiro et al. | 1961–1969 | — | — | [MIT](https://hml.mit.edu/ncfmf/) | [09](../09-fluid-dynamics-and-continuum/README.md) |
 | 22 | | CFD Python: 12 Steps to Navier–Stokes — Lorena A. Barba & Gilbert F. Forsyth (2013; JOSE 2018) | — | — | — | — | [GitHub](https://github.com/barbagroup/CFDPython) | [09](../09-fluid-dynamics-and-continuum/README.md) |
 | 23 | 🔑 | Nonlinear Dynamics and Chaos — Strogatz (Cornell lectures) | — | — | — | — | [YouTube](https://www.youtube.com/playlist?list=PLbN57C5Zdl6j_qJA-pARJnKsmROzPnO9V) | [10](../10-nonlinear-dynamics-and-chaos/README.md) |
 | 24 | | Essence of Linear Algebra | 3Blue1Brown | — | — | — | [YouTube](https://youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab) | Further reading |

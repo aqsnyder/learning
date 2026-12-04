@@ -44,7 +44,7 @@
 | Resource | Description |
 |----------|-------------|
 | [NBER Working Papers](https://www.nber.org/papers) | Pre-publication economics research papers |
-| [SSRN Economics](https://www.ssrn.com/index.cfm/en/econ/) | Social sciences preprint server |
+| [SSRN Economics](https://www.ssrn.com/en/index.cfm/ern) | Social sciences preprint server |
 | [EconPapers / RePEc](https://econpapers.repec.org/) | Largest economics paper repository |
 | [LessWrong](https://www.lesswrong.com/) | Community for rationality, decision theory, and AI alignment with economics overlap |
 | [Alignment Forum](https://www.alignmentforum.org/) | AI alignment research — heavy overlap with mechanism design and incentives |

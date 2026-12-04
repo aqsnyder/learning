@@ -81,7 +81,7 @@ After this section you can:
 
 | Priority | Type | Resource | Author(s) | Year | Link | Description |
 |---|---|---|---|---|---|---|
-| | 💡 Concept | Silent Payments (BIP 352) | — | — | [BIP 352](https://github.com/bitcoin/bips/blob/master/bip-0352.mediawiki) | Reusable stealth addresses that need no notification transaction. BIP Complete; wallet support is growing (e.g. Sparrow 2.5 receiving, 2026), libsecp256k1 0.8 ships a silent-payments module, and Bitcoin Core support is being merged (2026) |
+| | 💡 Concept | Silent Payments (BIP 352) | — | — | [BIP 352](https://github.com/bitcoin/bips/blob/master/bip-0352.mediawiki) | Reusable stealth addresses that need no notification transaction. BIP Complete; wallet support is growing (e.g. Sparrow 2.5 receiving, 2026), libsecp256k1 0.8 ships a silent-payments module, and Bitcoin Core support is in progress but not in a release (none as of 32.1, checked 2026-12-03) |
 | | 💡 Concept | Payjoin improvements (BIP 77 Async Payjoin, "v2") | — | — | [BIP 77](https://github.com/bitcoin/bips/blob/master/bip-0077.md) | Enhanced collaborative transaction privacy: an untrusted "directory" server relays encrypted messages, so receivers no longer need to run a public endpoint. Draft; reference implementation in [rust-payjoin](https://github.com/payjoin/rust-payjoin) |
 
 ### Mining

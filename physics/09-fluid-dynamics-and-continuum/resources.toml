@@ -63,9 +63,9 @@ title = "National Committee for Fluid Mechanics Films"
 authors = "Ascher Shapiro et al."
 year = "1961–1969"
 type = "video"
-url = "http://web.mit.edu/hml/ncfmf.html"
+url = "https://hml.mit.edu/ncfmf/"
 link_text = "MIT"
-verified = 2026-10-13
+verified = 2026-12-03
 
 [[groups.items]]
 id = "cfd-python-12-steps-to-navierstokes"

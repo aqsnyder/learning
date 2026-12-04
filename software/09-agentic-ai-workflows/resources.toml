@@ -124,6 +124,19 @@ description = "Randomized trial, 16 experienced maintainers, 246 tasks, early-20
 verified = 2026-10-13
 
 [[groups.items]]
+id = "how-ai-impacts-skill-formation"
+title = "How AI Impacts Skill Formation"
+authors = "Judy Hanwen Shen, Alex Tamkin"
+year = "2026"
+type = "paper"
+marks = ["ai"]
+url = "https://arxiv.org/abs/2601.20245"
+link_text = "arxiv.org/abs/2601.20245"
+description = "Randomized trial, 52 mostly junior developers learning an unfamiliar async library (Trio): the AI-assisted group scored 50% on a concept quiz against 67% for hand-coders (largest gap on debugging) and was not significantly faster. Those who asked the AI for explanations kept most of their learning; those who delegated the coding lost it. The measured case for learning by hand first."
+access = "free"
+verified = 2026-12-03
+
+[[groups.items]]
 id = "state-of-ai-assisted-software"
 title = "State of AI-assisted Software Development 2025 (DORA)"
 authors = "Google Cloud DORA"

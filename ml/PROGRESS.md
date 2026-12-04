@@ -264,6 +264,7 @@ pass are ticked. Everything else is there for going deeper.
 - [ ] MCUNet: Tiny Deep Learning on IoT Devices — Ji Lin, Wei-Ming Chen, Yujun Lin, John Cohn, Chuang Gan, Song Han <!-- id:ml/14/mcunet-tiny-deep-learning-on-iot-devices -->
 - [ ] emlearn — Jon Nordby et al. <!-- id:ml/14/emlearn -->
 - [ ] MLPerf Tiny Benchmark — Colby Banbury et al. <!-- id:ml/14/mlperf-tiny-benchmark -->
+- [ ] TinyML Hits the Memory Wall: A Benchmark of Ten Sub-Watt Edge Devices — Bonazzi et al. <!-- id:ml/14/tinyml-memory-wall -->
 - [ ] Speech Commands: A Dataset for Limited-Vocabulary Speech Recognition — Pete Warden <!-- id:ml/14/speech-commands-a-dataset-for-limited -->
 - [ ] Hidden Technical Debt in Machine Learning Systems — D. Sculley et al. <!-- id:ml/14/hidden-technical-debt-in-machine -->
 - [ ] Rules of Machine Learning: Best Practices for ML Engineering — Martin Zinkevich <!-- id:ml/14/rules-of-machine-learning-best-practices -->
@@ -375,6 +376,11 @@ pass are ticked. Everything else is there for going deeper.
 - [ ] Ahmed — Can an LLM reason about weights? <!-- id:ml/12/can-an-llm-reason-about-weights -->
 - [ ] Compiling Known Rules into Compact Neural Agents: Weight-Space Programming on Unseen Games — Jens Lehmann <!-- id:ml/12/compiling-known-rules-compact-neural-agents -->
 - [ ] Mixed Signals: Weight-Space Programming for EEG and ECG — Varam, Najafi, Atienza <!-- id:ml/12/mixed-signals-wsp-eeg-ecg -->
+- [ ] Goworek et al. — Replicating WSP <!-- id:ml/12/replicating-extending-wsp -->
+- [ ] Kundu — Same Fix, Different Weights <!-- id:ml/12/same-fix-different-weights -->
+- [ ] WeightBench: Evaluating Language Models as Weight-Space Programmers — Marasini, Khadka, Rahimi <!-- id:ml/12/weightbench -->
+- [ ] Weight-Space Programming Doesn't Need Transformers — Hyunjong Ok, Jaeho Lee <!-- id:ml/12/wsp-doesnt-need-transformers -->
+- [ ] Urban — LLM repair of a quantized network <!-- id:ml/12/llm-repair-quantized-network -->
 - [ ] 🛠️ Exercise 1: Reproduce Toy Models of Superposition <!-- id:ml/12/ex-1 -->
 - [ ] 🛠️ Exercise 2: Circuits with TransformerLens: induction heads, then IOI <!-- id:ml/12/ex-2 -->
 - [ ] 🛠️ Exercise 3: Logit lens vs. J-lens <!-- id:ml/12/ex-3 -->

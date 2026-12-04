@@ -86,10 +86,10 @@ title = "The Problem of Social Cost"
 authors = "Ronald Coase"
 year = "1960"
 type = "paper"
-url = "https://www.law.uchicago.edu/files/file/coase-problem.pdf"
+url = "https://www.law.uchicago.edu/lawecon/coaseinmemoriam/problemofsocialcost"
 link_text = "Link"
 description = "Introduced the Coase theorem — foundational for law and economics. Shows how property rights and bargaining resolve externalities."
-verified = 2026-10-13
+verified = 2026-12-03
 
 [[groups.items]]
 id = "beyond-markets-and-states-polycentric"

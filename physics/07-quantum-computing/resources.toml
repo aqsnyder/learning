@@ -33,8 +33,12 @@ id = "quantum-computing-john-preskill-caltech"
 title = "Quantum Computing — John Preskill (Caltech Ph219 lecture notes)"
 type = "docs"
 label = "Notes"
-url = "http://theory.caltech.edu/~preskill/ph219/index.html"
-link_text = "theory.caltech.edu"
+authors = "John Preskill"
+url = "https://preskill.caltech.edu/ph219/"
+link_text = "preskill.caltech.edu"
+description = "Course page for Caltech Physics/CS 219 (Quantum Computation), with Preskill's lecture-note PDFs (Chapters 1–10)."
+access = "free"
+verified = 2026-12-03
 
 [[groups.items]]
 id = "quantum-computing-since-democritus"
@@ -105,3 +109,15 @@ type = "paper"
 url = "https://arxiv.org/abs/2505.15917"
 link_text = "arXiv"
 verified = 2026-10-13
+
+[[groups.items]]
+id = "qec-below-color-code-threshold"
+title = "Quantum error correction well below the color code threshold"
+authors = "Lavasani, Reed, Dreiling et al."
+year = "2026"
+type = "paper"
+url = "https://arxiv.org/abs/2610.24077"
+link_text = "arXiv"
+description = "⚠️ Vendor preprint (Quantinuum), not yet peer-reviewed. Triangular color codes at distances 3, 5 and 7 on the 98-qubit Helios trapped-ion processor, with an error-suppression factor of about 12 per distance step (Google's surface code: about 2.1). A second hardware platform and code family below threshold; the company's fault-tolerance timelines are claims, not results."
+access = "free"
+verified = 2026-12-03

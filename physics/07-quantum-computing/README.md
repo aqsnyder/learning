@@ -30,7 +30,7 @@ After this section you can:
 | 🔑 | 🎓 Course | Understanding Quantum Information & Computation — John Watrous (IBM Quantum Learning; successor to the archived Qiskit Textbook) | — | — | [IBM Quantum Learning](https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information) | — |
 | 🔑 | 📕 Book | Quantum Computation and Quantum Information | Nielsen & Chuang | — | — | — |
 | | 🎓 Course | IBM Quantum Learning | — | — | [quantum.cloud.ibm.com/learning](https://quantum.cloud.ibm.com/learning/en) | — |
-| | 📘 Notes | Quantum Computing — John Preskill (Caltech Ph219 lecture notes) | — | — | [theory.caltech.edu](http://theory.caltech.edu/~preskill/ph219/index.html) | — |
+| | 📘 Notes (free) | Quantum Computing — John Preskill (Caltech Ph219 lecture notes) | John Preskill | — | [preskill.caltech.edu](https://preskill.caltech.edu/ph219/) | Course page for Caltech Physics/CS 219 (Quantum Computation), with Preskill's lecture-note PDFs (Chapters 1–10). |
 | | 📕 Book | Quantum Computing Since Democritus | Scott Aaronson | — | — | — |
 | | 🎥 Video | Some light quantum mechanics — 3Blue1Brown | — | — | [YouTube](https://www.youtube.com/watch?v=MzRCDLre1b4) | — |
 | | 📕 Book | Quantum Computer Science: An Introduction | N. David Mermin | — | — | — |
@@ -39,6 +39,7 @@ After this section you can:
 | | 📄 Paper | A Quantum Engineer's Guide to Superconducting Qubits | Krantz, Kjaergaard, Yan, Orlando, Gustavsson & Oliver | 2019 | [arXiv](https://arxiv.org/abs/1904.06560) | — |
 | | 📄 Paper | Quantum Error Correction Below the Surface Code Threshold — Google Quantum AI and Collaborators (Nature, 2024/2025) | — | — | [arXiv](https://arxiv.org/abs/2408.13687) | — |
 | | 📄 Paper | How to Factor 2048 Bit RSA Integers with Less Than a Million Noisy Qubits | Craig Gidney | 2025 | [arXiv](https://arxiv.org/abs/2505.15917) | — |
+| | 📄 Paper (free) | Quantum error correction well below the color code threshold | Lavasani, Reed, Dreiling et al. | 2026 | [arXiv](https://arxiv.org/abs/2610.24077) | ⚠️ Vendor preprint (Quantinuum), not yet peer-reviewed. Triangular color codes at distances 3, 5 and 7 on the 98-qubit Helios trapped-ion processor, with an error-suppression factor of about 12 per distance step (Google's surface code: about 2.1). A second hardware platform and code family below threshold; the company's fault-tolerance timelines are claims, not results. |
 
 <!-- resources:end -->
 
@@ -58,8 +59,9 @@ After this section you can:
 8. **Preskill — Quantum Computing in the NISQ Era and Beyond (2018)** — The short essay that named the "noisy intermediate-scale quantum" era: what noisy machines without error correction can and cannot do, and why fault tolerance is the real goal.
 9. **Krantz et al. — A Quantum Engineer's Guide to Superconducting Qubits (2019)** — The hardware view, written for engineers: transmon physics, microwave control and readout, noise and decoherence, and characterization. The closest bridge from this section to analog/RF hardware design.
 10. **Google Quantum AI — Quantum Error Correction Below the Surface Code Threshold (2024)** — The milestone result: a distance-7 surface-code memory (101 physical qubits) whose logical error rate drops by a factor of about 2.1 each time the code distance grows by two — the first surface code operating clearly below threshold, where adding qubits suppresses logical errors exponentially. Read after Nielsen & Chuang's error-correction chapter.
-11. **Aaronson — Quantum Computing Since Democritus** — Entertaining and intellectually stimulating tour connecting complexity theory to quantum mechanics.
-12. **Mermin — Quantum Computer Science** — Concise alternative textbook focused on the computer science perspective.
+11. **Lavasani et al. — Quantum error correction well below the color code threshold (2026)** — The trapped-ion counterpart: color codes on Quantinuum's Helios with a suppression factor of about 12 per distance step. A vendor preprint; compare its error model and cycle time with Google's before comparing the headline numbers.
+12. **Aaronson — Quantum Computing Since Democritus** — Entertaining and intellectually stimulating tour connecting complexity theory to quantum mechanics.
+13. **Mermin — Quantum Computer Science** — Concise alternative textbook focused on the computer science perspective.
 
 ---
 

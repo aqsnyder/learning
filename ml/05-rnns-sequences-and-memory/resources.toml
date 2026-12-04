@@ -11,10 +11,10 @@ authors = "Hochreiter, Schmidhuber"
 year = "1997"
 type = "paper"
 marks = ["core"]
-url = "https://www.bioinf.jku.at/publications/older/2604.pdf"
+url = "https://ml.jku.at/publications/older/2604.pdf"
 link_text = "Paper"
 description = "The original LSTM paper. Introduced gated memory cells to solve the vanishing gradient problem, enabling learning over long time dependencies."
-verified = 2026-10-13
+verified = 2026-12-03
 
 [[groups.items]]
 id = "the-unreasonable-effectiveness-of"

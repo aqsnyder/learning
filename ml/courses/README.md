@@ -25,7 +25,7 @@ Watch these alongside the corresponding section READMEs, not as a separate track
 | 18 | 🔑 | Deep Dive into LLMs – Andrej Karpathy (Video) | — | — | — | — | [youtube.com](https://www.youtube.com/watch?v=7xTGNNLPyMI) | [09](../09-llms-and-language/README.md) |
 | 19 | | Let's build the GPT Tokenizer – Andrej Karpathy (Video; lecture 8 of Zero to Hero) | — | — | — | — | [youtube.com](https://www.youtube.com/watch?v=zduSFxRajkE) | [09](../09-llms-and-language/README.md) |
 | 20 | | Let's reproduce GPT-2 (124M) – Andrej Karpathy (Video) | — | — | — | — | [youtube.com](https://www.youtube.com/watch?v=l8pRSuU81PU) | [09](../09-llms-and-language/README.md) |
-| 21 | | Stanford CS336: Language Modeling from Scratch | Hashimoto & Liang | 2025 | — | — | [cs336.stanford.edu](https://cs336.stanford.edu/spring2025/) | [09](../09-llms-and-language/README.md) |
+| 21 | | Stanford CS336: Language Modeling from Scratch | Hashimoto & Liang | 2025, 2026 | — | — | [cs336.stanford.edu](https://cs336.stanford.edu/) | [09](../09-llms-and-language/README.md) |
 | 22 | | RL Course | David Silver (DeepMind, YouTube) | — | — | — | [YouTube Playlist](https://www.youtube.com/playlist?list=PLqYmG7hTraZDM-OYHWgPebj2MfCFzFObQ) | [10](../10-reinforcement-learning/README.md) |
 | 23 | | Stanford CS234 – Reinforcement Learning (YouTube, Winter 2019 lectures) | — | — | — | — | [YouTube Playlist](https://www.youtube.com/playlist?list=PLoROMvodv4rOSOPzutgyCTapiGlY2Nd8u) | [10](../10-reinforcement-learning/README.md) |
 | 24 | | Spinning Up in Deep RL | Josh Achiam, OpenAI | 2018 | — | — | [spinningup.openai.com](https://spinningup.openai.com/) | [10](../10-reinforcement-learning/README.md) |

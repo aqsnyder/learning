@@ -155,6 +155,18 @@ description = "The industry-standard benchmark for tiny ML systems, built by mor
 verified = 2026-10-13
 
 [[groups.items]]
+id = "tinyml-memory-wall"
+title = "TinyML Hits the Memory Wall: A Benchmark of Ten Sub-Watt Edge Devices"
+authors = "Bonazzi et al."
+year = "2026"
+type = "paper"
+url = "https://arxiv.org/abs/2611.03392"
+link_text = "arxiv.org/abs/2611.03392"
+description = "⚠️ Preprint. Six CNNs and tiny transformers on ten sub-watt devices (including STM32N6, STM32U5, Alif E7/E8, GAP9, Apollo510B and Sony IMX500): on the NPU parts latency tracks memory traffic, not MAC count, and the NPU advantage grows from 1.4× to 8.2× with model intensity. Current measured evidence for \"memory, not FLOPs\"; check the paper for its runtimes and energy-measurement setup before quoting energy numbers."
+access = "free"
+verified = 2026-12-03
+
+[[groups.items]]
 id = "speech-commands-a-dataset-for-limited"
 title = "Speech Commands: A Dataset for Limited-Vocabulary Speech Recognition"
 authors = "Pete Warden"

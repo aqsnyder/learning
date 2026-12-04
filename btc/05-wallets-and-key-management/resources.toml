@@ -102,5 +102,5 @@ authors = "Pieter Wuille, Andrew Poelstra, Sanket Kanjalkar, Antoine Poinsot, Av
 type = "standard"
 url = "https://github.com/bitcoin/bips/blob/master/bip-0379.md"
 link_text = "BIP 379"
-description = "A composable, analyzable subset of Script for spending policies (multisig, timelocked recovery, inheritance); BIP 388 adapts descriptors and miniscript for hardware signers. Specs are Draft (379) and Complete (388) — check wallet support before relying on them"
+description = "A composable, analyzable subset of Script for spending policies (multisig, timelocked recovery, inheritance); BIP 388 adapts descriptors and miniscript for hardware signers. BIP 379 is Deployed (advanced in November 2026; Miniscript has shipped in Bitcoin Core since v26) and BIP 388 is Complete (BIPs repository, checked 2026-12-03) — check wallet support before relying on them"
 verified = 2026-10-13

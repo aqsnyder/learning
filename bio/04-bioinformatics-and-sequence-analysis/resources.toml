@@ -17,7 +17,7 @@ label = "Textbook"
 access = "paid"
 level = "intermediate"
 marks = ["core"]
-url = "https://www.cambridge.org/core/books/biological-sequence-analysis/921BB7F305C7D4F1EC0E84A141B2D4E1"
+url = "https://www.cambridge.org/core/product/identifier/9780511790492/type/book"
 link_text = "Cambridge University Press"
 description = "The definitive textbook on probabilistic methods in bioinformatics — covers pairwise alignment, HMMs, profile HMMs, phylogenetics, and RNA structure prediction with mathematical rigor"
 
